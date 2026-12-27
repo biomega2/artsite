@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<center>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>♥ 𝙡𝙞𝙩𝙩𝙡𝙚𝙗𝙖𝙗𝙮𝙢𝙤𝙣𝙠𝙚𝙮2 ♥</title>
+    <link rel="icon" id="favicon" href="favicon/frame_000.gif">
+<script>
+(function () {
+  var frames = [];
+  for (var n = 0; n <= 27; n++) {
+    var file = "favicon/frame_" + String(n).padStart(3, "0") + ".gif";
+    frames.push(file);
+    new Image().src = file;
+  }
+
+  var i = 0;
+  var icon = document.getElementById("favicon");
+
+  setInterval(function () {
+    icon.href = frames[i];
+    i = (i + 1) % frames.length;
+  }, 100);  
+})();
+</script>
+    <style type="text/css"> 
+      body {cursor: url("cursor.png"), default}
+    </style> 
+    <style>
+      
+        /* ================================================
+           THE MOST IMPORTANT WEBSITE OF THE WHOLE WIDE WEB   
+           ================================================ */
+
+      body{
+        background-image: url("mountain.png");
+        text-align:center;
+        color:#4ed0f8;
+        font-family: "courier"; 
+        font-size: 16px;
+      }
+      
+      .main{
+        background-image: url("artwouldgohere");
+        background-size: cover;
+        background-position: bottom;
+        background-color: #ffffff;
+        padding:10px;
+        border-radius: 40px;
+        border:2px dashed;
+        margin: 10px;
+        width: 870px;
+        height: 500px;
+      }
+      
+      .main2{
+        width: 950px;
+        margin: 0 auto;
+      }
+
+      A:hover {
+        BACKGROUND-COLOR: black; 
+        TEXT-DECORATION: none
+      }
+      
+      a, a:hover, .fixed-button, .fixed-button:hover {
+        cursor: url("cursor.png"), auto !important;
+      }
+      
+      /* fallin monkeys */
+	@-webkit-keyframes snowflakes-fall {
+		0% {
+			top: -10%
+		}
+		100% {
+			top: 100%
+		}
+	}
+	
+	@-webkit-keyframes snowflakes-shake {
+		0%,
+		100% {
+			-webkit-transform: translateX(0);
+			transform: translateX(0)
+		}
+		50% {
+			-webkit-transform: translateX(80px);
+			transform: translateX(80px)
+		}
+	}
+	
+	@keyframes snowflakes-fall {
+		0% {
+			top: -10%
+		}
+		100% {
+			top: 100%
+		}
+	}
+	
+	@keyframes snowflakes-shake {
+		0%,
+		100% {
+			transform: translateX(0)
+		}
+		50% {
+			transform: translateX(80px)
+		}
+	}
+	
+	.snowflake {
+		position: fixed;
+		top: -10%;
+		z-index: 9999;
+		-webkit-user-select: none;
+		-moz-user-select: none;
+		-ms-user-select: none;
+		user-select: none;
+		-webkit-animation-name: snowflakes-fall, snowflakes-shake;
+		-webkit-animation-duration: 10s, 3s;
+		-webkit-animation-timing-function: linear, ease-in-out;
+		-webkit-animation-iteration-count: infinite, infinite;
+		-webkit-animation-play-state: running, running;
+		animation-name: snowflakes-fall, snowflakes-shake;
+		animation-duration: 10s, 3s;
+		animation-timing-function: linear, ease-in-out;
+		animation-iteration-count: infinite, infinite;
+		animation-play-state: running, running
+	}
+	
+	.snowflake:nth-of-type(0) {
+		left: 1%;
+		-webkit-animation-delay: 0s, 0s;
+		animation-delay: 0s, 0s
+	}
+	
+	.snowflake:nth-of-type(1) {
+		left: 10%;
+		-webkit-animation-delay: 1s, 1s;
+		animation-delay: 1s, 1s
+	}
+	
+	.snowflake:nth-of-type(2) {
+		left: 20%;
+		-webkit-animation-delay: 6s, .5s;
+		animation-delay: 6s, .5s
+	}
+	
+	.snowflake:nth-of-type(3) {
+		left: 30%;
+		-webkit-animation-delay: 4s, 2s;
+		animation-delay: 4s, 2s
+	}
+	
+	.snowflake:nth-of-type(4) {
+		left: 40%;
+		-webkit-animation-delay: 2s, 2s;
+		animation-delay: 2s, 2s
+	}
+	
+	.snowflake:nth-of-type(5) {
+		left: 50%;
+		-webkit-animation-delay: 8s, 3s;
+		animation-delay: 8s, 3s
+	}
+	
+	.snowflake:nth-of-type(6) {
+		left: 60%;
+		-webkit-animation-delay: 6s, 2s;
+		animation-delay: 6s, 2s
+	}
+	
+	.snowflake:nth-of-type(7) {
+		left: 70%;
+		-webkit-animation-delay: 2.5s, 1s;
+		animation-delay: 2.5s, 1s
+	}
+	
+	.snowflake:nth-of-type(8) {
+		left: 80%;
+		-webkit-animation-delay: 1s, 0s;
+		animation-delay: 1s, 0s
+	}
+	
+	.snowflake:nth-of-type(9) {
+		left: 90%;
+		-webkit-animation-delay: 3s, 1.5s;
+		animation-delay: 3s, 1.5s
+	}
+	
+	.snowflake:nth-of-type(10) {
+		left: 25%;
+		-webkit-animation-delay: 2s, 0s;
+		animation-delay: 2s, 0s
+	}
+	
+	.snowflake:nth-of-type(11) {
+		left: 65%;
+		-webkit-animation-delay: 4s, 2.5s;
+		animation-delay: 4s, 2.5s
+	}
+      
+      @media only screen and (min-width: 1051px) {
+
+      
+
+      .rainbow {
+  display: inline-block;
+  text-align: left;
+  margin: 10px 0;
+  font-family: "Courier New", monospace;
+  font-size: 9px;
+  line-height: 1;
+
+  background-image: linear-gradient(to right,
+    #f00, #ff8000, #ff0, #80ff00, #0f0, #00ff80, #0ff,
+    #0080ff, #00f, #8000ff, #f0f, #ff0080, #f00);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: animatedBackground_a 2s linear infinite alternate;
+}
+
+@keyframes animatedBackground_a {
+  from { background-position: 0% 0; }
+  to   { background-position: 100% 0; }
+}
+
+.back-link {
+  display: inline-grid; 
+  place-items: center;
+  padding: 0 8px;
+}
+
+.back-link img,
+.back-link .back-art {
+  grid-area: 1 / 1;
+}
+
+.back-link .back-art {
+  visibility: hidden; 
+  margin: 0;
+  font-size: 12px;
+}
+
+.back-link:hover {
+  background: linear-gradient(to bottom, transparent 60%, #ffee8c 50%);
+}
+
+.back-link:hover img      { visibility: hidden; }
+.back-link:hover .back-art { visibility: visible; }
+
+    </style>
+  </head>
+  
+  <body>
+
+  <div class="main2">
+    <img src="monkey03.gif">
+    <img src="monkey01.gif">
+    <img src="monkey02.gif">
+    <img src="monkey05.gif">
+    <img src="monkey06.gif">
+    <img src="monkey04.gif">
+    <img src="monkey07.gif">
+    <br>
+    <pre class="rainbow">
+██     ██ ███████ ██       ██████  ██████  ███    ███ ███████     ████████  ██████      ███    ███ ██    ██      █████  ██████  ████████     ███████ ██ ████████ ███████ 
+██     ██ ██      ██      ██      ██    ██ ████  ████ ██             ██    ██    ██     ████  ████  ██  ██      ██   ██ ██   ██    ██        ██      ██    ██    ██      
+██  █  ██ █████   ██      ██      ██    ██ ██ ████ ██ █████          ██    ██    ██     ██ ████ ██   ████       ███████ ██████     ██        ███████ ██    ██    █████   
+██ ███ ██ ██      ██      ██      ██    ██ ██  ██  ██ ██             ██    ██    ██     ██  ██  ██    ██        ██   ██ ██   ██    ██             ██ ██    ██    ██      
+ ███ ███  ███████ ███████  ██████  ██████  ██      ██ ███████        ██     ██████      ██      ██    ██        ██   ██ ██   ██    ██        ███████ ██    ██    ███████
+</pre>
+
+<div class="main title" id="artbox"></div>
+
+<script>
+(function ()
+
+{
+  // DRAWINGS!!!!!!!!!!!!!!!!!!!!!!!! here
+  var art = ["alien1.png", "trenzas.png", "lastunicron.jpg"];
+  var speed = 76;
+  var maxSize = 400; 
+
+  var directions = [
+    [0, -1],  [0, 1], 
+    [-1, -1], [1, -1],
+    [-1, 1],  [1, 1]
+  ];
+
+  var box = document.getElementById("artbox");
+  var current = Math.floor(Math.random() * art.length);
+  var movement;
+
+  function showArt() {
+    var file = art[current];
+    var img = new Image();
+    img.onload = function () {
+      if (file !== art[current]) return;
+
+      var scale = Math.min(1, maxSize / Math.max(img.width, img.height));
+      var w = Math.round(img.width * scale);
+      var h = Math.round(img.height * scale);
+
+      box.style.backgroundImage = 'url("' + file + '")';
+      box.style.backgroundSize = w + "px " + h + "px";
+      box.style.backgroundRepeat = "repeat";
+
+      var d = directions[Math.floor(Math.random() * directions.length)];
+      var x = d[0] * w;
+      var y = d[1] * h;
+
+      if (movement) movement.cancel();
+      movement = box.animate(
+        [{ backgroundPosition: "0px 0px" },
+         { backgroundPosition: x + "px " + y + "px" }],
+        { duration: Math.hypot(x, y) / speed * 1000, iterations: Infinity }
+      );
+    };
+    img.src = file;
+  }
+
+  box.addEventListener("click", function () {
+    current = (current + 1) % art.length;
+    showArt();
+  });
+
+  showArt();
+})();
+</script> </div>
+    
+    <a class="back-link" href="https://biomega2.github.io/shelf">
+  <img src="monkey08.gif"">
+  <pre class="rainbow back-art">
+ ▄▀▀█▄▄   ▄▀▀█▄   ▄▀▄▄▄▄   ▄▀▀▄ █ 
+▐ ▄▀   █ ▐ ▄▀ ▀▄ █ █    ▌ █  █ ▄▀ 
+  █▄▄▄▀    █▄▄▄█ ▐ █      ▐  █▀▄  
+  █   █   ▄▀   █   █        █   █ 
+ ▄▀▄▄▄▀  █   ▄▀   ▄▀▄▄▄▄▀ ▄▀   █  
+█    ▐   ▐   ▐   █     ▐  █    ▐  
+▐                ▐        ▐       </pre>
+</a>
+
+
+    <!-- fallin monkeys -->
+     <div class="snowflakes">
+  <div class="snowflake"><img src="monkey.gif" style="width:20px;" /></div>
+  <div class="snowflake"><img src="monkey.gif" style="width:20px;" /></div>
+    <div class="snowflake"><img src="monkey.gif" style="width:20px;" /></div>
+    <div class="snowflake"><img src="monkey.gif" style="width:20px;" /></div>
+   <div class="snowflake"><img src="monkey.gif" style="width:20px;" /></div>
+     <div class="snowflake"><img src="monkey.gif" style="width:20px;" /></div>
+     <div class="snowflake"><img src="monkey.gif" style="width:20px;" /></div>
+     <div class="snowflake"><img src="monkey.gif" style="width:20px;" /></div>
+     <div class="snowflake"><img src="monkey.gif" style="width:20px;" /></div>
+     <div class="snowflake"><img src="monkey.gif" style="width:20px;" /></div>
+     <div class="snowflake"><img src="monkey.gif" style="width:20px;" /></div>
+     <div class="snowflake"><img src="monkey.gif" style="width:20px;" /></div>
+</div>
+</div>
+  </div>
+
+  </body>
+</html>
+</center>
+
+<!-- Sparkle script -->
+<script type="text/javascript">
+  var colour="random";
+  var sparkles=500;
+  var x=ox=400;
+  var y=oy=300;
+  var swide=800;
+  var shigh=600;
+  var sleft=sdown=0;
+  var tiny=new Array();
+  var star=new Array();
+  var starv=new Array();
+  var starx=new Array();
+  var stary=new Array();
+  var tinyx=new Array();
+  var tinyy=new Array();
+  var tinyv=new Array();
+
+  window.onload=function() { if (document.getElementById) {
+    var i, rats, rlef, rdow;
+    for (var i=0; i<sparkles; i++) {
+      var rats=createDiv(3, 3);
+      rats.style.visibility="hidden";
+      rats.style.zIndex="999";
+      document.body.appendChild(tiny[i]=rats);
+      starv[i]=0;
+      tinyv[i]=0;
+      var rats=createDiv(5, 5);
+      rats.style.backgroundColor="transparent";
+      rats.style.visibility="hidden";
+      rats.style.zIndex="999";
+      var rlef=createDiv(1, 5);
+      var rdow=createDiv(5, 1);
+      rats.appendChild(rlef);
+      rats.appendChild(rdow);
+      rlef.style.top="2px";
+      rlef.style.left="0px";
+      rdow.style.top="0px";
+      rdow.style.left="2px";
+      document.body.appendChild(star[i]=rats);
+    }
+    set_width();
+    sparkle();
+  }}
+
+  function sparkle() {
+    var c;
+    if (Math.abs(x-ox)>1 || Math.abs(y-oy)>1) {
+      ox=x;
+      oy=y;
+      for (c=0; c<sparkles; c++) if (!starv[c]) {
+        star[c].style.left=(starx[c]=x)+"px";
+        star[c].style.top=(stary[c]=y+1)+"px";
+        star[c].style.clip="rect(0px, 5px, 5px, 0px)";
+        star[c].childNodes[0].style.backgroundColor=star[c].childNodes[1].style.backgroundColor=(colour=="random")?newColour():colour;
+        star[c].style.visibility="visible";
+        starv[c]=50;
+        break;
+      }
+    }
+    for (c=0; c<sparkles; c++) {
+      if (starv[c]) update_star(c);
+      if (tinyv[c]) update_tiny(c);
+    }
+    setTimeout("sparkle()", 40);
+  }
+
+  function update_star(i) {
+    if (--starv[i]==25) star[i].style.clip="rect(1px, 4px, 4px, 1px)";
+    if (starv[i]) {
+      stary[i]+=1+Math.random()*3;
+      starx[i]+=(i%5-2)/5;
+      if (stary[i]<shigh+sdown) {
+        star[i].style.top=stary[i]+"px";
+        star[i].style.left=starx[i]+"px";
+      }
+      else {
+        star[i].style.visibility="hidden";
+        starv[i]=0;
+        return;
+      }
+    }
+    else {
+      tinyv[i]=50;
+      tiny[i].style.top=(tinyy[i]=stary[i])+"px";
+      tiny[i].style.left=(tinyx[i]=starx[i])+"px";
+      tiny[i].style.width="2px";
+      tiny[i].style.height="2px";
+      tiny[i].style.backgroundColor=star[i].childNodes[0].style.backgroundColor;
+      star[i].style.visibility="hidden";
+      tiny[i].style.visibility="visible"
+    }
+  }
+
+  function update_tiny(i) {
+    if (--tinyv[i]==25) {
+      tiny[i].style.width="1px";
+      tiny[i].style.height="1px";
+    }
+    if (tinyv[i]) {
+      tinyy[i]+=1+Math.random()*3;
+      tinyx[i]+=(i%5-2)/5;
+      if (tinyy[i]<shigh+sdown) {
+        tiny[i].style.top=tinyy[i]+"px";
+        tiny[i].style.left=tinyx[i]+"px";
+      }
+      else {
+        tiny[i].style.visibility="hidden";
+        tinyv[i]=0;
+        return;
+      }
+    }
+    else tiny[i].style.visibility="hidden";
+  }
+
+  document.onmousemove=mouse;
+  function mouse(e) {
+    if (e) {
+      y=e.pageY;
+      x=e.pageX;
+    }
+    else {
+      set_scroll();
+      y=event.y+sdown;
+      x=event.x+sleft;
+    }
+  }
+
+  window.onscroll=set_scroll;
+  function set_scroll() {
+    if (typeof(self.pageYOffset)=='number') {
+      sdown=self.pageYOffset;
+      sleft=self.pageXOffset;
+    }
+    else if (document.body && (document.body.scrollTop || document.body.scrollLeft)) {
+      sdown=document.body.scrollTop;
+      sleft=document.body.scrollLeft;
+    }
+    else if (document.documentElement && (document.documentElement.scrollTop || document.documentElement.scrollLeft)) {
+      sleft=document.documentElement.scrollLeft;
+      sdown=document.documentElement.scrollTop;
+    }
+    else {
+      sdown=0;
+      sleft=0;
+    }
+  }
+
+  window.onresize=set_width;
+  function set_width() {
+    var sw_min=999999;
+    var sh_min=999999;
+    if (document.documentElement && document.documentElement.clientWidth) {
+      if (document.documentElement.clientWidth>0) sw_min=document.documentElement.clientWidth;
+      if (document.documentElement.clientHeight>0) sh_min=document.documentElement.clientHeight;
+    }
+    if (typeof(self.innerWidth)=='number' && self.innerWidth) {
+      if (self.innerWidth>0 && self.innerWidth<sw_min) sw_min=self.innerWidth;
+      if (self.innerHeight>0 && self.innerHeight<sh_min) sh_min=self.innerHeight;
+    }
+    if (document.body.clientWidth) {
+      if (document.body.clientWidth>0 && document.body.clientWidth<sw_min) sw_min=document.body.clientWidth;
+      if (document.body.clientHeight>0 && document.body.clientHeight<sh_min) sh_min=document.body.clientHeight;
+    }
+    if (sw_min==999999 || sh_min==999999) {
+      sw_min=800;
+      sh_min=600;
+    }
+    swide=sw_min;
+    shigh=sh_min;
+  }
+
+  function createDiv(height, width) {
+    var div=document.createElement("div");
+    div.style.position="absolute";
+    div.style.height=height+"px";
+    div.style.width=width+"px";
+    div.style.overflow="hidden";
+    return (div);
+  }
+
+  function newColour() {
+    var c=new Array();
+    c[0]=255;
+    c[1]=Math.floor(Math.random()*256);
+    c[2]=Math.floor(Math.random()*(256-c[1]/2));
+    c.sort(function(){return (0.5 - Math.random());});
+    return ("rgb("+c[0]+", "+c[1]+", "+c[2]+")");
+  }
+</script>
+
+</html>
